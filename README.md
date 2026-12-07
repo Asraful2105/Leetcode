@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Asraful2105/Leetcode/tree/master/0020-valid-parentheses) |
 | [0844-backspace-string-compare](https://github.com/Asraful2105/Leetcode/tree/master/0844-backspace-string-compare) |
+| [3174-clear-digits](https://github.com/Asraful2105/Leetcode/tree/master/3174-clear-digits) |
 ## Stack
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Asraful2105/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0682-baseball-game](https://github.com/Asraful2105/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Asraful2105/Leetcode/tree/master/0844-backspace-string-compare) |
+| [3174-clear-digits](https://github.com/Asraful2105/Leetcode/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/Asraful2105/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Asraful2105/Leetcode/tree/master/0844-backspace-string-compare) |
+| [3174-clear-digits](https://github.com/Asraful2105/Leetcode/tree/master/3174-clear-digits) |
 ## Binary Search Tree
 |  |
 | ------- |
